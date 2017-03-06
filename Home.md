@@ -1,7 +1,7 @@
 Welcome to the MMM-FreeBox-Monitor wiki!
 
 
-![MMM-FreeBox-Monitor: The module for MagicMirror. ](2016-06-30_14-34-46.png)
+![](https://github.com/tataille/MMM-FreeBox-Monitor/raw/master/2016-06-30_14-34-46.png)
 
 # Module: MMM-FreeBox-Monitor
 
@@ -96,11 +96,11 @@ The following properties can be configured:
 
 Before starting the Magic Mirror. Open your Freebox admin page at http://mafreebox.freebox.fr -> "Paramètres de la Freebox" -> "Gestion des accès". Check that "Permettre les nouvelles demandes d'association" is checked
 
-![MMM-FreeBox-Monitor: Application association ](2016-11-23_21-43-40.png)
+![MMM-FreeBox-Monitor: Application association ](https://github.com/tataille/MMM-FreeBox-Monitor/raw/master/2016-11-23_21-43-40.png)
 
 The first time the Magic Mirror starts, a request is sent to Freebox Server to register the application. Select "Oui" on LCD display to register the mirror.
 
-![MMM-FreeBox-Monitor: Registration ](20160630_234117.png)
+![](https://github.com/tataille/MMM-FreeBox-Monitor/raw/master/20160630_234117.png)
 
 Once session is opened, a file <code>freebox.txt</code> is created at the root of Magic Mirror installation directory. If you change the configuration for <code>mirrorName</code> or <code>ip</code>, you must delete this file.
 
